@@ -35,7 +35,7 @@ public class ServicioPass {
         agregarCaracteresAleatorios(passwordChars, ESPECIALES, req.getNumCaractEspeciales());
 
         //random
-        Collections.shuffle(passwordChars);
+        Collections.shuffle(passwordChars, random);
 
         
         StringBuilder password = new StringBuilder(passwordChars.size());
